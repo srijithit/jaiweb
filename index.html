@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FLICKKORA.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGO SPACE -->
+<div class="logo">
+    <img src="logo.png" alt="FLICKKORA Logo">
+</div>
+<CENTER>
+<header class="fade-in">
+    <h1>FLICKKORA</h1>
+</header>
+</CENTER>
+<section class="main">
+
+    <div class="left slide-up">
+        <div class="transparent-box">
+            <img src="573544460_18050672390645745_8659831084140964697_n.jpg"
+                 class="profile-img">
+        </div>
+    </div>
+
+    <div class="right slide-up">
+        <div class="about-box">
+            <h3>About</h3>
+            <p>
+                I’m Jai Bharath, a photographer and video editor with a strong passion for visual storytelling.
+                I believe every moment has a story, and my goal is to capture those moments in a way that feels
+                authentic, cinematic, and impactful.<br><br>
+
+                My work focuses on creating visually striking photographs and videos through thoughtful composition,
+                creative angles, and precise editing. From capturing raw emotions to crafting polished final visuals,
+                I pay close attention to detail at every stage of the creative process.<br><br>
+
+                With a deep interest in both photography and video editing, I continuously explore new techniques,
+                styles, and technologies to improve my craft. I aim to deliver visuals that not only look good but
+                also connect with people and leave a lasting impression.<br><br>
+
+                Whether it’s portraits, events, cinematic videos, or creative projects, I approach every shoot with
+                creativity, professionalism, and a clear artistic vision.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<!-- CREATIONS -->
+<section class="creations">
+    <div class="creations-row three-box">
+
+        <div class="media-box">
+            <span class="box-label">VIDEO</span>
+            <video class="local-video" autoplay muted loop playsinline>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="media-box image-box">
+            <span class="box-label">IMAGES</span>
+            <img src="photo1.jpg" class="slide active">
+            <img src="photo2.jpg" class="slide">
+            <img src="photo3.jpg" class="slide">
+        </div>
+
+        <div class="media-box">
+            <span class="box-label">DRONE</span>
+            <video class="local-video" autoplay muted loop playsinline>
+                <source src="drone.mp4" type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<CENTER><h2>Contact Me</h2></CENTER>
+<section class="contact-section">
+
+
+    <!-- DARK FORM (MAILTO JS) -->
+    <form id="contactForm" class="contact-form">
+
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="tel" id="phone" placeholder="Phone">
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="message" placeholder="Message" required></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/919087915193" target="_blank" class="float whatsapp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+</a>
+
+<!-- FLOATING INSTAGRAM -->
+<a href="https://www.instagram.com/flickkora" target="_blank" class="float instagram">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png">
+</a>
+
+<!-- MAILTO SCRIPT -->
+<script>
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    if (!name || !email || !message) {
+        alert('Please fill all required fields.');
+        return;
+    }
+
+    const to = 'flickkora20@gmail.com';
+    const subject = encodeURIComponent('Website Contact Form Inquiry');
+
+    const body = encodeURIComponent(
+        `Name: ${name}\n` +
+        `Email: ${email}\n` +
+        `Phone: ${phone || 'N/A'}\n\n` +
+        `Message:\n${message}`
+    );
+
+    window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+});
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
